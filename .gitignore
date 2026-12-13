@@ -1,0 +1,5 @@
+backend/target/
+analytics-hadoop/target/
+cpp-engine/build/
+.DS_Store
+*.log
