@@ -1,0 +1,6 @@
+/mnt/data/sonora_work/sonora/cpp-engine/build/CMakeFiles/sonora_core.dir
+/mnt/data/sonora_work/sonora/cpp-engine/build/CMakeFiles/sonora_demo.dir
+/mnt/data/sonora_work/sonora/cpp-engine/build/CMakeFiles/sonora_tests.dir
+/mnt/data/sonora_work/sonora/cpp-engine/build/CMakeFiles/test.dir
+/mnt/data/sonora_work/sonora/cpp-engine/build/CMakeFiles/edit_cache.dir
+/mnt/data/sonora_work/sonora/cpp-engine/build/CMakeFiles/rebuild_cache.dir

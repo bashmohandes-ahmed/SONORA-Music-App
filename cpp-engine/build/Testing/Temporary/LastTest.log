@@ -1,0 +1,18 @@
+Start testing: Dec 13 10:56 UTC
+----------------------------------------------------------
+1/1 Testing: playback_core_tests
+1/1 Test: playback_core_tests
+Command: "/mnt/data/sonora_work/sonora/cpp-engine/build/sonora_tests"
+Directory: /mnt/data/sonora_work/sonora/cpp-engine/build
+"playback_core_tests" start time: Dec 13 10:56 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"playback_core_tests" end time: Dec 13 10:56 UTC
+"playback_core_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 13 10:56 UTC

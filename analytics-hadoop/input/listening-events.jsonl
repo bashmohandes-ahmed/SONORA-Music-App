@@ -1,0 +1,7 @@
+{"songId": "s1", "songTitle": "Midnight City", "userId": "u1", "eventType": "play", "playedAt": "2026-12-13T10:00:00Z", "durationSeconds": 180}
+{"songId": "s2", "songTitle": "Sunset Lover", "userId": "u1", "eventType": "play", "playedAt": "2026-12-13T10:04:00Z", "durationSeconds": 210}
+{"songId": "s1", "songTitle": "Midnight City", "userId": "u2", "eventType": "play", "playedAt": "2026-12-13T10:09:00Z", "durationSeconds": 244}
+{"songId": "s3", "songTitle": "Intro", "userId": "u3", "eventType": "skip", "playedAt": "2026-12-13T10:11:00Z", "durationSeconds": 12}
+{"songId": "s1", "songTitle": "Midnight City", "userId": "u3", "eventType": "play", "playedAt": "2026-12-13T10:15:00Z", "durationSeconds": 200}
+{"songId": "s4", "songTitle": "A Moment Apart", "userId": "u2", "eventType": "skip", "playedAt": "2026-12-13T10:19:00Z", "durationSeconds": 8}
+{"songId": "s2", "songTitle": "Sunset Lover", "userId": "u4", "eventType": "play", "playedAt": "2026-12-13T10:21:00Z", "durationSeconds": 210}

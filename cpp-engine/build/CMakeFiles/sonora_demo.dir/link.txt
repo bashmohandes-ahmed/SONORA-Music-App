@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/sonora_demo.dir/link.d CMakeFiles/sonora_demo.dir/src/main.cpp.o -o sonora_demo  libsonora_core.a

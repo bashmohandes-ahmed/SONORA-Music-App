@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsonora_core.a CMakeFiles/sonora_core.dir/src/player.cpp.o
+/usr/bin/ranlib libsonora_core.a
